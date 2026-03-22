@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INSIGNIA 2026 | Where Innovation Meets Celebration</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+    
+    
+
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <i data-lucide="zap"></i>
+                    <span>INSIGNIA<span class="text-gradient-primary"></span></span>
+                </a>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#contact" class="nav-cta">Connect</a>
+                    <button class="mobile-toggle" id="mobile-toggle">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h1 class="text-gradient-primary">INSIGNIA<span class="text-gradient-secondary"></span></h1>
+            <p>Where innovation meets celebration...</p>
+
+            <div class="hero-ctas">
+                <a href="#events" class="btn btn-primary">Explore Events</a>
+                <a href="#register" class="btn btn-secondary">Register Now</a>
+            </div>
+
+            <div class="event-details">
+                <div class="event-detail-item">
+                    <span>25-27 MARCH 2026</span>
+                </div>
+                <div class="event-detail-item">
+                    <span>DHARWAD, Karnataka</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-ornament-1"></div>
+            <div class="hero-ornament-2"></div>
+        </div>
+    </section>
+
+    <!-- Events Section — 3D Flip Cards -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>THE <span class="text-gradient-secondary">LINEUP</span></h2>
+                <p>Pure competition. Pure innovation. Choose your battle.</p>
+
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="tech">Technical</button>
+                    <button class="filter-btn" data-filter="cultural">Cultural</button>
+                    <button class="filter-btn" data-filter="gaming">Gaming</button>
+                </div>
+            </div>
+
+            <div class="events-grid" id="events-grid">
+
+                <div class="flip-card" data-category="tech">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                            <div class="flip-icon">💻</div>
+                            <div class="event-category-tag tech">TECH</div>
+                            <h3 class="flip-title">Cyber Strike</h3>
+                            <p class="flip-sub">Cybersecurity Hackathon</p>
+                            <span class="flip-hint">Hover to reveal ↗</span>
+                        </div>
+                        <div class="flip-card-back" style="--card-accent: #00F5FF;">
+                            <div class="flip-back-emoji">💻</div>
+                            <h3>Cyber Strike</h3>
+                            <p>Master the art of cybersecurity in this high-stakes hackathon. Protect the grid, crack
+                                the code.</p>
+                            <div class="flip-prize">
+                                <span class="prize-label">Prize Pool</span>
+                                <span class="prize-value">&#8377;25,000</span>
+                            </div>
+                            <button class="btn btn-flip-register">Register Now &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card" data-category="cultural">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                            <div class="flip-icon">&#127925;</div>
+                            <div class="event-category-tag cultural">CULTURAL</div>
+                            <h3 class="flip-title">Synth Beats</h3>
+                            <p class="flip-sub">Battle of Bands</p>
+                            <span class="flip-hint">Hover to reveal ↗</span>
+                        </div>
+                        <div class="flip-card-back" style="--card-accent: #FF6FD8;">
+                            <div class="flip-back-emoji">&#127925;</div>
+                            <h3>Synth Beats</h3>
+                            <p>The ultimate battle of the bands. Let electronic rhythms take over the night stage.</p>
+                            <div class="flip-prize">
+                                <span class="prize-label">Prize Pool</span>
+                                <span class="prize-value">&#8377;20,000</span>
+                            </div>
+                            <button class="btn btn-flip-register">Register Now &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card" data-category="gaming">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                            <div class="flip-icon">&#127918;</div>
+                            <div class="event-category-tag gaming">GAMING</div>
+                            <h3 class="flip-title">Valorant Alpha</h3>
+                            <p class="flip-sub">Tactical Shooter Tournament</p>
+                            <span class="flip-hint">Hover to reveal ↗</span>
+                        </div>
+                        <div class="flip-card-back" style="--card-accent: #FFD93D;">
+                            <div class="flip-back-emoji">&#127918;</div>
+                            <h3>Valorant Alpha</h3>
+                            <p>Showcase your tactical prowess and aim in the most anticipated Valorant tournament.</p>
+                            <div class="flip-prize">
+                                <span class="prize-label">Prize Pool</span>
+                                <span class="prize-value">&#8377;15,000</span>
+                            </div>
+                            <button class="btn btn-flip-register">Register Now &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card" data-category="tech">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                            <div class="flip-icon">&#129302;</div>
+                            <div class="event-category-tag tech">TECH</div>
+                            <h3 class="flip-title">Robo Rumble</h3>
+                            <p class="flip-sub">Robot Combat Competition</p>
+                            <span class="flip-hint">Hover to reveal ↗</span>
+                        </div>
+                        <div class="flip-card-back" style="--card-accent: #4FACFE;">
+                            <div class="flip-back-emoji">&#129302;</div>
+                            <h3>Robo Rumble</h3>
+                            <p>Witness metal clash in this high-octane robot combat competition. Build, battle,
+                                dominate.</p>
+                            <div class="flip-prize">
+                                <span class="prize-label">Prize Pool</span>
+                                <span class="prize-value">&#8377;30,000</span>
+                            </div>
+                            <button class="btn btn-flip-register">Register Now &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>EVENT <span class="text-gradient-primary">TIMELINE</span></h2>
+                <p>Don't miss a single moment of the futuristic madness.</p>
+
+                <div class="day-tabs">
+                    <button class="day-btn active" onclick="showDay(1)">Day 01</button>
+                    <button class="day-btn" onclick="showDay(2)">Day 02</button>
+                </div>
+            </div>
+
+            <div class="timeline" id="day-1-timeline">
+                <div class="timeline-progress-line">
+                    <div class="timeline-progress-fill" id="day1-progress"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><span>&#127914;</span></div>
+                    <div class="timeline-content glass">
+                        <span class="timeline-time">10:00 AM</span>
+                        <h3>Inauguration Ceremony</h3>
+                        <p>Grand opening with holographic show and keynote by industry leaders.</p>
+                        <span class="timeline-loc"><i data-lucide="map-pin"></i> Main Auditorium</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><span>&#128300;</span></div>
+                    <div class="timeline-content glass">
+                        <span class="timeline-time">12:30 PM</span>
+                        <h3>Tech Expo Starts</h3>
+                        <p>Latest innovations in AI, Robotics, and Web3 on display.</p>
+                        <span class="timeline-loc"><i data-lucide="map-pin"></i> Innovation Lab</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><span>&#128187;</span></div>
+                    <div class="timeline-content glass">
+                        <span class="timeline-time">03:00 PM</span>
+                        <h3>Coding Sprint</h3>
+                        <p>Competitive programming battle for the fastest coders.</p>
+                        <span class="timeline-loc"><i data-lucide="map-pin"></i> Computer Center</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><span>&#127925;</span></div>
+                    <div class="timeline-content glass">
+                        <span class="timeline-time">07:00 PM</span>
+                        <h3>Neon Night Dance</h3>
+                        <p>Experience the vibe with neon-themed dance performances.</p>
+                        <span class="timeline-loc"><i data-lucide="map-pin"></i> Open Air Theater</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline" id="day-2-timeline" style="display: none;">
+                <div class="timeline-progress-line">
+                    <div class="timeline-progress-fill" id="day2-progress"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><span>&#127918;</span></div>
+                    <div class="timeline-content glass">
+                        <span class="timeline-time">09:00 AM</span>
+                        <h3>Gaming Finals</h3>
+                        <p>The best gamers compete for the ultimate glory.</p>
+                        <span class="timeline-loc"><i data-lucide="map-pin"></i> Gaming Arena</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><span>&#128640;</span></div>
+                    <div class="timeline-content glass">
+                        <span class="timeline-time">11:00 AM</span>
+                        <h3>Workshop: Web3 Future</h3>
+                        <p>Learn about the decentralized future of the internet.</p>
+                        <span class="timeline-loc"><i data-lucide="map-pin"></i> Seminar Hall B</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><span>&#127928;</span></div>
+                    <div class="timeline-content glass">
+                        <span class="timeline-time">04:00 PM</span>
+                        <h3>Battle of Bands</h3>
+                        <p>Live music performances by top college bands.</p>
+                        <span class="timeline-loc"><i data-lucide="map-pin"></i> Main Stage</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"><span>&#127942;</span></div>
+                    <div class="timeline-content glass">
+                        <span class="timeline-time">08:00 PM</span>
+                        <h3>Closing &amp; Awards</h3>
+                        <p>Recognizing the winners and celebrating the end of the fest.</p>
+                        <span class="timeline-loc"><i data-lucide="map-pin"></i> Main Auditorium</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section — Cinematic Masonry -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>VISUAL <span class="text-gradient-secondary">EXPERIENCE</span></h2>
+                <p>A glimpse into the vibrant atmosphere of Future Carnival.</p>
+            </div>
+
+            <div class="gallery-masonry">
+
+                <div class="gal-item gal-tall" data-tilt>
+                    <div class="gal-bg"
+                        style="background: linear-gradient(135deg, #FF6FD8 0%, #3813C2 60%, #0A0A12 100%);"></div>
+                    <div class="gal-icon-big">&#127908;</div>
+                    <div class="gal-overlay">
+                        <div class="gal-tag cultural-t">CULTURAL</div>
+                        <h4>Night Glow</h4>
+                        <p>Main Stage</p>
+                        <button class="gal-btn">View Gallery</button>
+                    </div>
+                </div>
+
+                <div class="gal-item" data-tilt>
+                    <div class="gal-bg"
+                        style="background: linear-gradient(135deg, #00F5FF 0%, #4FACFE 50%, #0A0A12 100%);"></div>
+                    <div class="gal-icon-big">&#128300;</div>
+                    <div class="gal-overlay">
+                        <div class="gal-tag tech-t">TECHNICAL</div>
+                        <h4>Tech Expo</h4>
+                        <p>Innovation Lab</p>
+                        <button class="gal-btn">View Gallery</button>
+                    </div>
+                </div>
+
+                <div class="gal-item gal-wide" data-tilt>
+                    <div class="gal-bg" style="background: linear-gradient(135deg, #FFD93D 0%, #FF6FD8 100%);"></div>
+                    <div class="gal-icon-big">&#127928;</div>
+                    <div class="gal-overlay">
+                        <div class="gal-tag cultural-t">CULTURAL</div>
+                        <h4>Main Stage</h4>
+                        <p>Live Concert</p>
+                        <button class="gal-btn">View Gallery</button>
+                    </div>
+                </div>
+
+                <div class="gal-item gal-tall" data-tilt>
+                    <div class="gal-bg" style="background: linear-gradient(135deg, #3813C2 0%, #00F5FF 100%);"></div>
+                    <div class="gal-icon-big">&#128187;</div>
+                    <div class="gal-overlay">
+                        <div class="gal-tag tech-t">TECHNICAL</div>
+                        <h4>Hackathon</h4>
+                        <p>Computer Center</p>
+                        <button class="gal-btn">View Gallery</button>
+                    </div>
+                </div>
+
+                <div class="gal-item" data-tilt>
+                    <div class="gal-bg" style="background: linear-gradient(135deg, #00F5FF 0%, #FFD93D 100%);"></div>
+                    <div class="gal-icon-big">&#127918;</div>
+                    <div class="gal-overlay">
+                        <div class="gal-tag gaming-t">GAMING</div>
+                        <h4>Gaming Arena</h4>
+                        <p>Finals Night</p>
+                        <button class="gal-btn">View Gallery</button>
+                    </div>
+                </div>
+
+                <div class="gal-item gal-wide" data-tilt>
+                    <div class="gal-bg" style="background: linear-gradient(135deg, #FF6FD8 0%, #FFD93D 100%);"></div>
+                    <div class="gal-icon-big">&#127917;</div>
+                    <div class="gal-overlay">
+                        <div class="gal-tag cultural-t">CULTURAL</div>
+                        <h4>Crowd Vibe</h4>
+                        <p>Open Air Theater</p>
+                        <button class="gal-btn">View Gallery</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2 class="text-gradient-primary">THE VISION</h2>
+                <p>Future Carnival is more than just a fest; it's a glimpse into the next decade. We bring together the
+                    brightest minds from across the country to compete, collaborate, and celebrate the fusion of
+                    technology and culture.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3 class="stat-num" data-target="5000">0</h3>
+                        <span>Attendees</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-num" data-target="50">0</h3>
+                        <span>Events</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-num" data-target="20">0</h3>
+                        <span>Workshops</span>
+                    </div>
+                </div>
+                <div class="about-icons">
+                    <div class="about-icon-box glass">
+                        <i data-lucide="cpu"></i>
+                        <span>Innovation</span>
+                    </div>
+                    <div class="about-icon-box glass">
+                        <i data-lucide="music"></i>
+                        <span>Culture</span>
+                    </div>
+                    <div class="about-icon-box glass">
+                        <i data-lucide="users"></i>
+                        <span>Community</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image-side glass">
+                <div class="glow-orb"></div>
+                <div class="experience-card glass">
+                    <i data-lucide="sparkles"></i>
+                    <h4>Premium Experience</h4>
+                    <p>Curated for the future generation of creators.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>GET IN <span class="text-gradient-secondary">TOUCH</span></h2>
+                <p>Have questions or want to partner with us? Reach out today.</p>
+            </div>
+
+            <div class="contact-asym-grid">
+                <div class="contact-info-panel glass reveal-hidden">
+                    <div class="info-item">
+                        <div class="info-icon"><i data-lucide="mail"></i></div>
+                        <div class="info-text">
+                            <h4>Email Us</h4>
+                            <p>hello@futurecarnival.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i data-lucide="phone"></i></div>
+                        <div class="info-text">
+                            <h4>Call Us</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                        <div class="info-text">
+                            <h4>Visit Us</h4>
+                            <p>Main Campus, Solapur, Maharashtra</p>
+                        </div>
+                    </div>
+                    <div class="social-panel">
+                        <a href="#" class="social-link"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel glass reveal-hidden">
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Full Name" required>
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary w-100">Send Transmission &rarr;</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i data-lucide="zap"></i>
+                    <span>INSIGNIA<span class="text-gradient-primary"></span></span>
+                </a>
+                <p>The premier techno-cultural festival of India. Shaping the future, one event at a time.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#schedule">Schedule</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Guidelines</a></li>
+                        <li><a href="#">Registration Help</a></li>
+                        <li><a href="#">Terms &amp; Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Insignia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
